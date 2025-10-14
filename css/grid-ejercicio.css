@@ -1,0 +1,64 @@
+@import url(style.css);
+
+.grid-ejercicio{
+    display: grid;
+    grid-template-columns: repeat(4,200px);
+    grid-template-rows: repeat(4, 200px);
+
+
+}
+
+.item:nth-child(n+1):nth-child(-n+2),.item:nth-child(n+4):nth-child(-n+6) {
+    background-color: rgb(55, 58, 48);
+    border: none;
+}
+
+.item:nth-child(n+9):nth-child(-n+10),.item:nth-child(n+13):nth-child(-n+14) {
+    background-color: rgb(31, 39, 147);
+    border: none;
+}
+
+.item:nth-child(n+3):nth-child(-n+4),.item:nth-child(n+7):nth-child(-n+8) {
+    background-color: rgb(136, 192, 15);
+    border: none;
+}
+
+
+.item:nth-child(n+11):nth-child(-n+12),.item:nth-child(n+15):nth-child(-n+16) {
+    background-color: rgb(180, 15, 192);
+    border: none;
+}
+
+
+/* .item:nth-child(n+1):nth-child(-n+2),.item:nth-child(n+5):nth-child(-n+6) {
+    background-color: aqua;
+    border: none;
+    background-image: url('https://media1.thrillophilia.com/filestore/n2ib9inwzcilxpg3aumbigvq4jus_IMG_World_Dubai_Fun_38a0986c1a.jpg?w=400&dpr=2');
+    background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; 
+
+}
+
+.item:nth-child(n+3):nth-child(-n+4),.item:nth-child(n+7):nth-child(-n+8) {
+    background-color: rgb(136, 192, 15);
+    border: none;
+}
+
+.item:nth-child(n+9):nth-child(-n+10),.item:nth-child(n+13):nth-child(-n+14) {
+    background-color: rgb(37, 37, 150);
+    border: none;
+}
+
+.item:nth-child(n+11):nth-child(-n+12),.item:nth-child(n+15):nth-child(-n+16) {
+    background-color: rgb(205, 170, 14);
+    border: none;
+}
+
+.item:nth-child(17){
+    
+    z-index: 5;
+} */
+
+
+

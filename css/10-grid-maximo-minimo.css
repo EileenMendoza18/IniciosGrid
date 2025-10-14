@@ -1,0 +1,9 @@
+@import url(style.css);
+
+.MaximoMinimo{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(min-content, 200px));
+    grid-template-columns: repeat(4, minmax(100px, max-content));
+    grid-template-columns: repeat(4, minmax(max-content, 100px));
+    
+}

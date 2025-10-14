@@ -1,0 +1,49 @@
+@import url(style.css);
+
+.grid-con-areas{
+    display: grid;
+    grid-template-rows: repeat(12, 1fr);
+    grid-template-columns: repeat(12,1fr);
+    grid-template-areas: "header header header header header header header header header header header header" 
+    "header header header header header header header header header header header header"
+    "header header header header header header header header header header header header"
+    "formulario formulario formulario formulario . violeta . . . . . ."
+    "formulario formulario formulario formulario . violeta verde verde . . . ."
+    "formulario formulario formulario formulario . violeta verde verde . . . ."
+    "azul azul azul azul azul violeta verde verde . . . ."
+    "azul azul azul azul azul violeta verde verde . . . ."
+    "azul azul azul azul azul violeta . . rojo rojo rojo rojo"
+    "azul azul azul azul azul violeta . . rojo rojo rojo rojo"
+    "azul azul azul azul azul violeta . . rojo rojo rojo rojo"
+    "azul azul azul azul azul violeta . . rojo rojo rojo rojo"
+    
+    ;
+
+}
+.header{
+    grid-area: header;
+    background-color: rgb(255, 255, 255);
+}
+
+.formulario{
+    grid-area: formulario;
+    background-color: gold;
+}
+
+.azul{
+    grid-area: azul;
+    background-color: rgb(0, 190, 247);
+}
+.rojo{
+    grid-area: rojo;
+    background-color: red;
+}
+
+.verde{
+    grid-area: verde;
+    background-color: green;
+}
+.violeta{
+    grid-area: violeta;
+    background-color: blueviolet;
+}

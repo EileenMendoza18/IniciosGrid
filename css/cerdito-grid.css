@@ -1,0 +1,230 @@
+@import url(style.css);
+
+body{
+    background-color: aqua;
+}
+
+.cerdito-grid{
+    display: grid;
+    background-color: aliceblue;
+    grid-template-rows: repeat(20, 1fr);
+    grid-template-columns: repeat(20,1fr);
+    grid-template-areas: ". . . . . . . . . . . . . . . . . . . . "
+    ". . . . . . . . . . . . . . . . . . . . "
+    ". . . negro negro negro . . . . . . negro13 negro13 negro13 . . . . . "
+    ". . negro2 rosado rosado2 rosado2 negro14 negro14 negro14 negro14 negro14 negro14 rosado19 rosado19 rosado19 negro12 . . . . "
+    ". . negro2 rosado fucsia fucsia2 rosado3 rosado3 rosado3 rosado3 rosado3 rosado3 fucsia3 . rosado20 negro12 . . . . "
+    ". . negro2 rosado fucsia rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 . rosado20 negro12 . . . . "
+    ". . . negro3 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 negro11 . . . . . "
+    ". . . negro3 rosado6 rosado6 negro18 rosado9 rosado9 rosado9 rosado9 negro19 rosado10 rosado10 negro11 . . . . . "
+    ". . . negro3 rosado6 rosado6 rosado7 . . . . rosado11 rosado11 rosado11 negro11 . . . . . "
+    ". . . negro3 rosado6 rosado6 rosado7 . . . . rosado12 rosado12 rosado12 negro11 . . . . . "
+    ". . . . negro4 rosado8 rosado7 . . . . rosado13 rosado13 negro10 . . . . . . "
+    ". . . . negro4 negro16 rosado14 rosado14 rosado14 rosado14 rosado14 rosado14 negro17 negro10 . . . . . . "
+    ". . . . negro4 rosado15 rosado15 rosado15 rosado15 rosado15 rosado15 rosado15 rosado15 negro10 . . . . . . "
+    ". . . . negro4 rosado16 rosado16 rosado16 rosado16 rosado16 rosado16 rosado16 rosado16 negro10 . . . . . . "
+    ". . . . negro4 rosado17 rosado17 rosado17 negro6 negro7 rosado18 rosado18 rosado18 negro10 . . . . . . "
+    ". . . . negro4 . negro15 . negro6 . . negro9 . negro10 . . . . . . "
+    ". . . . . negro5 negro5 negro5 . . negro8 negro8 negro8 . . . . . . . "
+    
+}
+
+
+.negro{
+    grid-area: negro;
+    background-color: black;
+
+}
+.negro2{
+    grid-area: negro2;
+    background-color: black;
+}
+.negro3{
+    grid-area: negro3;
+    background-color: black;
+}
+.negro4{
+    grid-area: negro4;
+    background-color: black;
+}
+.negro5{
+    grid-area: negro5;
+    background-color: black;
+}
+.negro6{
+    grid-area: negro6;
+    background-color: black;
+}
+.negro7{
+    grid-area: negro7;
+    background-color: black;
+}
+.negro8{
+    grid-area: negro8;
+    background-color: black;
+}
+
+.negro9{
+    grid-area: negro9;
+    background-color: black;
+}
+.negro10{
+    grid-area: negro10;
+    background-color: black;
+}
+.negro11{
+    grid-area: negro11;
+    background-color: black;
+}
+.negro12{
+    grid-area: negro12;
+    background-color: black;
+}
+.negro13{
+    grid-area: negro13;
+    background-color: black;
+}
+.negro14{
+    grid-area: negro14;
+    background-color: black;
+}
+.negro15{
+    grid-area: negro15;
+    background-color: black;
+}
+.negro16{
+    grid-area: negro16;
+    background-color: black;
+}
+.negro17{
+    grid-area: negro17;
+    background-color: black;
+}
+.negro18{
+    grid-area: negro18;
+    background-color: black;
+}
+.negro19{
+    grid-area: negro19;
+    background-color: black;
+}
+
+.rosado{
+    grid-area: rosado;
+    background-color: rgb(237, 167, 167);
+}
+
+.rosado2{
+    grid-area: rosado2;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado3{
+    grid-area: rosado3;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado4{
+    grid-area: rosado4;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado5{
+    grid-area: rosado5;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado6{
+    grid-area: rosado6;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado7{
+    grid-area: rosado7;
+    background-color:  rgb(237, 167, 167);
+}
+
+.rosado8{
+    grid-area: rosado8;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado9{
+    grid-area: rosado9;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado10{
+    grid-area: rosado10;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado11{
+    grid-area: rosado11;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado12{
+    grid-area: rosado12;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado13{
+    grid-area: rosado13;
+    background-color:  rgb(237, 167, 167);
+}
+
+.rosado14{
+    grid-area: rosado14;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado15{
+    grid-area: rosado15;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado16{
+    grid-area: rosado16;
+    background-color:  rgb(237, 167, 167);
+}
+.rosado17{
+    grid-area: rosado17;
+    background-color:  rgb(237, 167, 167);
+}
+
+.rosado18{
+    grid-area: rosado18;
+    background-color:  rgb(237, 167, 167);
+}
+
+.rosado19{
+    grid-area: rosado19;
+    background-color:  rgb(237, 167, 167);
+}
+
+.rosado20{
+    grid-area: rosado20;
+    background-color:  rgb(237, 167, 167);
+}
+
+.fucsia{
+    grid-area: fucsia;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia2{
+    grid-area: fucsia2;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia3{
+    grid-area: fucsia3;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia4{
+    grid-area: fucsia4;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia5{
+    grid-area: fucsia5;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia6{
+    grid-area: fucsia6;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia7{
+    grid-area: fucsia7;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia8{
+    grid-area: fucsia8;
+    background-color:  rgb(255, 111, 111);
+}

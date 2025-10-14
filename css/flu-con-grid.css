@@ -1,0 +1,16 @@
+@import url(style.css);
+
+.flu-con-grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(3, 150px);
+
+    /* flujo */
+    grid-auto-flow: row;
+    /* grid-auto-flow: auto; */
+    grid-auto-flow: column;
+    /* grid-auto-rows: auto; */
+    grid-auto-rows: 100px;
+    /* grid-auto-columns: auto ; */
+    grid-auto-columns: 450px ;
+}
