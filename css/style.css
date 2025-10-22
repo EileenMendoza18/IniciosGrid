@@ -11,7 +11,7 @@ body{
     justify-content: center;
     align-items: center;
 }
-.container{
+.container, .containers {
     width: 80%;
     height: 80vh;
     background-color: #222;
@@ -20,6 +20,9 @@ body{
 .item {
     background-color: #666;
     border: solid 1px #999;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     padding: 1rem;
+    color: aliceblue;
+    
 }
+

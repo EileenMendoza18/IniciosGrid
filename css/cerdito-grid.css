@@ -13,18 +13,18 @@ body{
     ". . . . . . . . . . . . . . . . . . . . "
     ". . . negro negro negro . . . . . . negro13 negro13 negro13 . . . . . "
     ". . negro2 rosado rosado2 rosado2 negro14 negro14 negro14 negro14 negro14 negro14 rosado19 rosado19 rosado19 negro12 . . . . "
-    ". . negro2 rosado fucsia fucsia2 rosado3 rosado3 rosado3 rosado3 rosado3 rosado3 fucsia3 . rosado20 negro12 . . . . "
-    ". . negro2 rosado fucsia rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 . rosado20 negro12 . . . . "
+    ". . negro2 rosado fucsia fucsia2 rosado3 rosado3 rosado3 rosado3 rosado3 rosado3 fucsia3 fucsia3 rosado20 negro12 . . . . "
+    ". . negro2 rosado fucsia rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 rosado4 fucsia4 rosado20 negro12 . . . . "
     ". . . negro3 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 rosado5 negro11 . . . . . "
     ". . . negro3 rosado6 rosado6 negro18 rosado9 rosado9 rosado9 rosado9 negro19 rosado10 rosado10 negro11 . . . . . "
-    ". . . negro3 rosado6 rosado6 rosado7 . . . . rosado11 rosado11 rosado11 negro11 . . . . . "
-    ". . . negro3 rosado6 rosado6 rosado7 . . . . rosado12 rosado12 rosado12 negro11 . . . . . "
-    ". . . . negro4 rosado8 rosado7 . . . . rosado13 rosado13 negro10 . . . . . . "
+    ". . . negro3 rosado6 rosado6 rosado7 fucsia5 fucsia5 fucsia5 fucsia5 rosado11 rosado11 rosado11 negro11 . . . . . "
+    ". . . negro3 rosado6 rosado6 rosado7 fucsia5 fucsia5 fucsia5 fucsia5 rosado12 rosado12 rosado12 negro11 . . . . . "
+    ". . . . negro4 rosado8 rosado7 fucsia5 fucsia5 fucsia5 fucsia5 rosado13 rosado13 negro10 . . . . . . "
     ". . . . negro4 negro16 rosado14 rosado14 rosado14 rosado14 rosado14 rosado14 negro17 negro10 . . . . . . "
     ". . . . negro4 rosado15 rosado15 rosado15 rosado15 rosado15 rosado15 rosado15 rosado15 negro10 . . . . . . "
     ". . . . negro4 rosado16 rosado16 rosado16 rosado16 rosado16 rosado16 rosado16 rosado16 negro10 . . . . . . "
     ". . . . negro4 rosado17 rosado17 rosado17 negro6 negro7 rosado18 rosado18 rosado18 negro10 . . . . . . "
-    ". . . . negro4 . negro15 . negro6 . . negro9 . negro10 . . . . . . "
+    ". . . . negro4 fucsia6 negro15 fucsia7 negro6 . fucsia8 negro9 fucsia9 negro10 . . . . . . "
     ". . . . . negro5 negro5 negro5 . . negro8 negro8 negro8 . . . . . . . "
     
 }
@@ -226,5 +226,9 @@ body{
 }
 .fucsia8{
     grid-area: fucsia8;
+    background-color:  rgb(255, 111, 111);
+}
+.fucsia9{
+    grid-area: fucsia9;
     background-color:  rgb(255, 111, 111);
 }
